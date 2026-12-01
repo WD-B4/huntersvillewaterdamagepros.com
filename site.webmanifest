@@ -1,0 +1,20 @@
+{
+ "name": "Huntersville Water Damage Pros",
+ "short_name": "Huntersville Pros",
+ "start_url": "/",
+ "display": "browser",
+ "theme_color": "#052B38",
+ "background_color": "#EEF5F8",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
